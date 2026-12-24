@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /pricing.html
+Sitemap: https://nuelsids.csii.africa/sitemap.xml
