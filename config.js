@@ -1,5 +1,5 @@
 window.NUEL_CONFIG = {
   supabaseUrl: "https://orfrumalplkdvhywwuoz.supabase.co",
-  supabaseAnonKey: "YOUR_ACTUAL_PUBLISHABLE_KEY",
+  supabaseAnonKey: "sb_publishable_qKAmPutwYu9nVokINVQ9qw_CzwPaQFG",
   contactEmail: "nuelsids@gmail.com"
 };
